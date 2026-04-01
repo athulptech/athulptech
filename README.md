@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi there 👋  
+    
+# Hi there, I'm Athul P 👋
 
-<!--
-**athulptech/athulptech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Profile Banner](https://img.shields.io/badge/Welcome-to-my-GitHub-brightgreen)
 
-Here are some ideas to get you started:
+## About Me
+I am currently working as a **Learning and Business Development Associate**. I am passionate about exploring new technologies and expanding my skill set in the tech field.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Learning
+- **Python** 🐍 – Programming and automation.  
+
+## 💻 Skills
+- Business Development  
+- Learning & Training  
+- Python (beginner/intermediate)  
+
+## 📫 Connect with Me
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin/)
+
+## ⚡ Fun Fact
+I love exploring new tech domains and applying what I learn to real-world problems.  
+
+## 📊 GitHub Stats
+![Athul's GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
