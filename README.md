@@ -17,7 +17,7 @@ I am currently working as a **Learning and Business Development Associate**. I a
 
 ## 📫 Connect with Me
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athul-p-021402235)
 
 ## ⚡ Fun Fact
 I love exploring new tech domains and applying what I learn to real-world problems.  
